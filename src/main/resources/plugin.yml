@@ -1,0 +1,15 @@
+name: FloatingInventory
+version: 1.0.1
+main: dev.server.floatinginventory.FloatingInventoryPlugin
+description: Shows a player's inventory as a floating panel visible to nearby players.
+author: jeramvishal
+api-version: '1.21.4'
+commands:
+  invpanel:
+    description: Toggle your floating inventory panel.
+    usage: /invpanel
+    permission: floatinginventory.use
+permissions:
+  floatinginventory.use:
+    description: Allows use of the floating inventory panel.
+    default: true
